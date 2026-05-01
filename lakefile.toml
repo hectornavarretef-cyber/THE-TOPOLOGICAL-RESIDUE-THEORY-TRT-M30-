@@ -1,0 +1,15 @@
+name = "TRT_M30"
+version = "0.1.0"
+defaultTargets = ["trt_m30_exe"]
+
+# Define la librería matemática abstracta (donde viven tus teoremas)
+[[lean_lib]]
+name = "TRT"
+
+# Define el ejecutable binario nativo (tu autómata O(1))
+[[lean_exe]]
+name = "trt_m30_exe"
+root = "Main"
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
